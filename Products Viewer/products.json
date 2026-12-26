@@ -1,0 +1,56 @@
+[
+  {
+    "Product": {
+      "id": "121",
+      "name": "iPhone 5s",
+      "description": "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. While it's an older model, it still provides a reliable user experience.",
+      "price": "199.99",
+      "image_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp"
+    }
+  },
+  {
+    "Product": {
+      "id": "122",
+      "name": "iPhone 6",
+      "description": "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced new features and design elements, making it a popular choice in its time.",
+      "price": "299.99",
+      "image_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp"
+    }
+  },
+  {
+    "Product": {
+      "id": "123",
+      "name": "iPhone 13 Pro",
+      "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+      "price": "1099.99",
+      "image_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp"
+    }
+  },
+  {
+    "Product": {
+      "id": "124",
+      "name": "iPhone X",
+      "description": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance. It represents a milestone in iPhone design and innovation.",
+      "price": "899.99",
+      "image_url": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp"
+    }
+  },
+  {
+    "Product": {
+      "id": "125",
+      "name": "Oppo A57",
+      "description": "The Oppo A57 is a mid-range smartphone known for its sleek design and capable features. It offers a balance of performance and affordability, making it a popular choice.",
+      "price": "249.99",
+      "image_url": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp"
+    }
+  },
+  {
+    "Product": {
+      "id": "126",
+      "name": "Oppo F19 Pro Plus",
+      "description": "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities. It boasts advanced photography features and a powerful performance for a premium user experience.",
+      "price": "399.99",
+      "image_url": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
+    }
+  }
+]

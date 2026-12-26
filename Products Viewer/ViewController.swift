@@ -33,6 +33,9 @@ class ViewController: UIViewController {
                     target: self,
                     action: #selector(menuButtonTapped) //it tells iOS which method to call when the button is pressed.
                 )
+        // VoiceOver reads this, and the UI tests find the button by it.
+        navigationItem.leftBarButtonItem?.accessibilityLabel = "Menu"
+        tableView.accessibilityIdentifier = "productsTable"
         tableView.dataSource = self
         tableView.delegate = self
         // SkeletonView divides the table height by this to count its rows,

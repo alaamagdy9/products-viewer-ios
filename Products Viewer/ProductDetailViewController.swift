@@ -53,6 +53,7 @@ class ProductDetailViewController: UIViewController {
         titleLabel.font = .preferredFont(forTextStyle: .title2)
         titleLabel.textAlignment = .center
         titleLabel.numberOfLines = 0
+        titleLabel.accessibilityIdentifier = "productDetailTitle"
 
         imageView.contentMode = .scaleAspectFit //displays the entire image without stretching it.
         imageView.backgroundColor = .secondarySystemBackground

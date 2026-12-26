@@ -58,6 +58,10 @@ class ProductCell: UITableViewCell {
         nameLabel.text = " "
         descriptionLabel.text = " "
         priceLabel.text = " "
+
+        // Stable names the UI tests use to find these labels.
+        nameLabel.accessibilityIdentifier = "productName"
+        priceLabel.accessibilityIdentifier = "productPrice"
     }
     
     private func setUpConstraints() {
